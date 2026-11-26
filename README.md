@@ -22,7 +22,7 @@ OpenAPI · Postman · REST APIs · JSON · API contract documentation
 
 ## Additional project
 
-[Java Product Model Demo](https://github.com/caakaan/Project) — a small Java 17 and Maven project exploring product data modeling.
+[Java Product Model Demo](https://github.com/caakaan/java-product-model-demo) — a small Java 17 and Maven project exploring product data modeling.
 
 ## Contact
 

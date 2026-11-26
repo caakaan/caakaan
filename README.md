@@ -1,14 +1,39 @@
-##     Rodrigo Cakan
-  <div> 
-  <a href="https://www.facebook.com/rodrigo.cakan" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" target="_blank"></a> 
-  <a href="https://www.linkedin.com/in/rodrigo-antonio-ribeiro-cakan-287691134/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-  <a href = "mailto:contatorodrigocakan@outlook.com"><img src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" target="_blank"></a>
-  <a href="https://api.whatsapp.com/send?phone=5531995268099" target="blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" target="_blank"></a>
-</div>
+# Rodrigo Cakan
 
+**Software Quality | API Testing & Automation**
 
-![Rodrigo GitHub stats](https://github-readme-stats.vercel.app/api?username=caakaan&show_icons=true&theme=dark)
+Portfolio focused on API quality, clear contract documentation, and repeatable testing workflows.
 
+## Featured work
 
-  
+### [Northwind Test Platform API Portfolio](https://github.com/caakaan/northwind-test-platform-api-portfolio)
 
+A documented REST API portfolio with an OpenAPI 3.0.3 specification and a Postman Collection v2.1.
+
+- 40 documented API paths
+- 58 Postman requests and 235 example responses
+- [Live API](https://northwind-test-platform.vercel.app)
+- [API documentation](https://northwind-test-platform.vercel.app/api-docs)
+- [Postman collection](https://go.postman.co/workspace/cc66a8a1-e924-458b-9a21-90d1098c3491/collection/589c1b77-a9fc-4f31-8083-1bc53fbcbab9)
+
+## Tools and practices
+
+OpenAPI · Postman · REST APIs · JSON · API contract documentation
+
+## Additional project
+
+[Java Product Model Demo](https://github.com/caakaan/Project) — a small Java 17 and Maven project exploring product data modeling.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/rodrigo-antonio-ribeiro-cakan-287691134/) · [Email](mailto:contatorodrigocakan@outlook.com)
+
+---
+
+# Em português
+
+Portfólio em qualidade de software e testes de API, com foco em documentação de contratos e fluxos reutilizáveis no Postman.
+
+O projeto em destaque contém uma especificação OpenAPI 3.0.3 e uma coleção Postman v2.1 com 40 caminhos documentados, 58 requisições e 235 exemplos de resposta.
+
+[LinkedIn](https://www.linkedin.com/in/rodrigo-antonio-ribeiro-cakan-287691134/) · [E-mail](mailto:contatorodrigocakan@outlook.com)
